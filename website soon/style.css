@@ -1,0 +1,181 @@
+/*
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+}
+/*
+.container {
+  max-width: 600px;
+  padding: 20px;
+} 
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+}
+
+.countdown div {
+  flex: 1;
+  padding: 10px;
+}
+
+.countdown span {
+  font-size: 3rem;
+  display: block;
+}
+
+small {
+  font-size: 1rem;
+  color: #ccc;
+}
+  .container{
+  width: 100vw;
+  height: 100vh;
+  background-image: url(images/light-underwater-ripples-kxa5fhv1ckopel03.jpg);
+  background-position: center;
+  background-size: cover;
+  padding: 0 8%;
+
+}
+.logo{
+  width: 120px;
+  padding: 20px 0;
+  cursor: pointer;
+}
+.content{
+  top: 50%;
+  position: absolute;
+  transform: translateY(-50%);
+  color: #fff;
+}
+.content h1{
+  font-size: 64px;
+  font-weight: 600;
+ /* margin-bottom: 10px; 
+}
+
+.content button{
+  background: transparent;
+  border: 2px solid #fff;
+  outline: none;
+  padding: 12px 25px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+  cursor: pointer;
+}
+.content button img{
+  width: 15px;
+  margin-left: 10px;
+} */
+
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+.container{
+  width: 100vw;
+  height: 100vh;
+  background-image: url(images/light-underwater-ripples-kxa5fhv1ckopel03.jpg);
+  background-position: center;
+  background-size: cover;
+  padding: 0 8%;
+
+}
+.logo{
+  width: 120px;
+  padding: 20px 0;
+  cursor: pointer;
+}
+.content{
+  top: 50%;
+  position: absolute;
+  transform: translateY(-50%);
+  color: #fff;
+}
+.content h1{
+  font-size: 64px;
+  font-weight: 600;
+ /* margin-bottom: 10px; */
+}
+.content h1 span{
+  color: #ff375f;
+}
+
+.content button{
+  background: transparent;
+  border: 2px solid #fff;
+  outline: none;
+  padding: 12px 25px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+  cursor: pointer;
+}
+.content button img{
+  width: 15px;
+  margin-left: 10px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+}
+
+.countdown div {
+  flex: 1;
+  padding: 10px;
+ 
+}
+
+.countdown span {
+  font-size: 3rem;
+  display: block;
+}
+
+small {
+  font-size: 1rem;
+  color: #ccc;
+}
+.rocket{
+  width: 250px;
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+  animation: rocket 4s linear infinite;
+}
+@keyframes rocket{
+  0%{
+    bottom: 0;
+    opacity: 0;
+  }
+  
+  100%{
+    bottom: 105%;
+    opacity: 1;
+  }
+}
